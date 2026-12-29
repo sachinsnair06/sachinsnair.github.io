@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Sasi Nair | IT Support</title>
+  <meta name="description" content="Sachin Sasi Nair, entry-level IT support and desktop support candidate in Mississauga, Ontario." />
+
+  <!-- Favicon monogram -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f46e5'/><text y='.9em' x='50%' text-anchor='middle' font-size='54' font-family='Inter,sans-serif' font-weight='700' fill='white'>SSN</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Portfolio Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Scroll progress bar ── -->
+  <div id="scroll-progress"></div>
+
+  <!-- ── Cursor glow ── -->
+  <div id="cursor-glow"></div>
+
+  <!-- ── Dark mode toggle ── -->
+  <button class="theme-btn" id="themeBtn" title="Toggle dark mode" onclick="toggleDark()">
+    <i class="fas fa-moon" id="themeIcon"></i>
+  </button>
+
+  <!-- ============================================================
+       SMOOTH SCROLL CONTAINER
+  ============================================================ -->
+  <div class="modal-backdrop" id="modalBackdrop">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modal-header"><span id="modalEmoji"></span><button class="modal-close" aria-label="Close"><i class="fas fa-xmark"></i></button></div>
+<div class="modal-body"><div class="modal-tags" id="modalTags"></div><div class="modal-title" id="modalTitle"></div><div class="modal-desc" id="modalDesc"></div></div>
+</div></div>
+<div id="smooth-wrapper">
+  <div id="smooth-root">
+  <div class="page">
+
+    <!-- decorative top-right illustration -->
+    <div class="grid-bg"></div>
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <div class="hero">
+      <div class="avatar"><img src="avatar.jpg" alt="Sketch portrait of Sachin Sasi Nair" /></div>
+      <h1 class="hero-name">Sachin Sasi Nair</h1>
+      <p class="hero-role">UX Designer moving into IT support</p>
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        Open to entry-level IT support roles
+      </div>
+      <div class="hero-btns">
+        <a href="Sachin_Sasi_Nair_Resume.pdf" download id="resumeBtn" class="btn-primary">Download resume</a>
+        <a href="#contact" class="btn-outline">Contact me</a>
+      </div>
+      <div class="hero-socials">
+<a href="https://www.linkedin.com/in/sachinsnair06/" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+<a href="https://github.com/sachinsnair06" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+</div>
+    </div>
+
+    <div class="section-row" id="about">
+<h2 class="section-label">About</h2>
+<div class="section-content">
+<div class="about-text">
+<p>I’m looking for an entry-level IT support or desktop support role in the Mississauga area.</p>
+<p>I’ve spent 8 years designing and testing digital products. Much of that work is support work too: finding where users get stuck, writing down how to reproduce a problem, and explaining the fix in plain language.</p>
+<p>I’ve also handled first-line troubleshooting for colleagues and set up Windows and Linux on office workstations. I hold the Google IT Support Professional Certificate and I’m currently studying for CompTIA Security+.</p>
+</div>
+</div>
+</div>
+
+<div class="section-row" id="projects">
+<h2 class="section-label">Projects</h2>
+<div class="section-content"><div class="projects-grid">
+<div class="project-card" role="button" tabindex="0" data-title="Workstation OS setup" data-emoji="💻" data-desc="Installed, configured and set up Windows and Linux on office workstations at Grasshopper Design in Bangalore." data-tags="Windows|Linux"><div class="project-thumb">💻</div><div class="project-info"><div class="project-name">Workstation OS setup</div><div class="project-sub">Windows and Linux installs</div></div></div>
+<div class="project-card" role="button" tabindex="0" data-title="First-line troubleshooting" data-emoji="🛠️" data-desc="Helped colleagues with common computer, software and operating system issues, alongside design and development duties." data-tags="End-user support|Software"><div class="project-thumb">🛠️</div><div class="project-info"><div class="project-name">First-line troubleshooting</div><div class="project-sub">Helping colleagues</div></div></div>
+<div class="project-card" role="button" tabindex="0" data-title="Networking labs" data-emoji="🌐" data-desc="Hands-on labs from the CompTIA Network+ N10-009 course on Udemy, covering subnetting, switching, routing, wireless and network troubleshooting." data-tags="TCP/IP|VLANs|Troubleshooting"><div class="project-thumb">🌐</div><div class="project-info"><div class="project-name">Networking labs</div><div class="project-sub">Network+ course work</div></div></div>
+<div class="project-card" role="button" tabindex="0" data-title="Issue documentation" data-emoji="📝" data-desc="Tested applications, recorded steps to reproduce problems and passed them to technical teams to fix and verify." data-tags="Testing|Documentation"><div class="project-thumb">📝</div><div class="project-info"><div class="project-name">Issue documentation</div><div class="project-sub">Testing and handoff</div></div></div>
+</div></div>
+</div>
+
+<div class="section-row" id="experience">
+<h2 class="section-label">Experience</h2>
+<div class="section-content">
+<div class="exp-list"><div class="exp-card"><div class="exp-header"><div class="exp-left"><div class="exp-logo" style="background:#ede9fe;">💼</div><div><div class="exp-title">Freelance Consultant</div><div class="exp-company">Grasshopper Design Pvt Ltd, remote</div></div></div><div class="exp-period">June 2023 – June 2026</div></div><ul class="exp-bullets"><li>Provide freelance consulting services for digital products and technology-related projects.</li><li>Work extensively with computers, software applications, operating systems, and web technologies.</li><li>Troubleshoot and investigate basic software, system, and technology-related issues.</li><li>Test digital applications and communicate issues and requirements with technical team members and clients.</li><li>Design user-focused digital products as a UX designer, gathering user feedback and turning user problems into clear requirements for developers.</li><li>Run usability tests and user walkthroughs to find where users get stuck, document the issues, and recommend fixes.</li><li>Explain technical issues and solutions in plain language to non-technical clients and stakeholders.</li></ul></div>
+<div class="exp-card"><div class="exp-header"><div class="exp-left"><div class="exp-logo" style="background:#e8f5e9;">🟢</div><div><div class="exp-title">UX Designer – Contract</div><div class="exp-company">Pilot PMR, Toronto</div></div></div><div class="exp-period">April 2023 – June 2023</div></div><ul class="exp-bullets"><li>Worked with desktop computers and software applications in a professional technology environment.</li><li>Tested digital products and identified and documented application and software-related issues.</li><li>Collaborated with technical teams and stakeholders to support issue investigation and resolution.</li><li>Created wireframes and prototypes as a UX designer, working with developers and stakeholders on user-facing features.</li><li>Reviewed user flows, documented steps to reproduce usability problems, and handed them to the technical team for resolution.</li></ul></div>
+<div class="exp-card"><div class="exp-header"><div class="exp-left"><div class="exp-logo" style="background:#e3f2fd;">🔷</div><div><div class="exp-title">UX Designer</div><div class="exp-company">Hamon Technologies, Kozhikode</div></div></div><div class="exp-period">2022 – 2023</div></div><ul class="exp-bullets"><li>Worked extensively with computers, software applications, and digital technology platforms.</li><li>Tested applications across desktop and mobile environments and documented software and functional issues.</li><li>Collaborated with developers and stakeholders to investigate and verify issue resolution.</li><li>Created wireframes, prototypes, and user flows, and supported usability testing for desktop and mobile products.</li><li>Gathered user feedback and translated user-reported problems into clear, actionable requirements for developers.</li><li>Produced design documentation and handoff specs so development teams could implement and verify fixes accurately.</li></ul></div>
+<div class="exp-card"><div class="exp-header"><div class="exp-left"><div class="exp-logo" style="background:#fce4ec;">🔴</div><div><div class="exp-title">UX Designer + Full Stack Developer</div><div class="exp-company">Grasshopper Design Pvt Ltd, Bangalore</div></div></div><div class="exp-period">2018 – 2022</div></div><ul class="exp-bullets"><li>Designed user interfaces and developed web applications as a UX designer and full stack developer using Python, Django, PHP, and Laravel.</li><li>Tested and troubleshot digital applications, collaborating with technical teams to identify and resolve issues.</li><li>Provided first-line troubleshooting for common computer, software, and operating system issues reported by colleagues, alongside primary design and development duties.</li><li>Performed Windows and Linux operating system installation, configuration, and setup on office workstations.</li></ul></div>
+</div>
+</div>
+</div>
+
+<div class="section-row" id="education">
+<h2 class="section-label">Education</h2>
+<div class="section-content">
+<div class="edu-card"><div class="edu-header"><div class="edu-left"><div class="edu-logo">🎓</div><div><div class="edu-degree">Bachelor of Computer Applications (BCA)</div><div class="edu-school">Ramaiah College of Arts, Science and Commerce, Bangalore University</div></div></div></div></div>
+</div>
+</div>
+
+<div class="section-row" id="skills">
+<h2 class="section-label">Skills</h2>
+<div class="section-content">
+<div class="skills-wrap"><span class="skill-tag">End-user support</span><span class="skill-tag">Hardware and software troubleshooting</span><span class="skill-tag">Computer setup</span><span class="skill-tag">Software and OS installation</span><span class="skill-tag">Peripherals</span><span class="skill-tag">Remote support</span><span class="skill-tag">Ticketing and incident notes</span><span class="skill-tag">Customer service</span><span class="skill-tag">Windows</span><span class="skill-tag">Linux</span><span class="skill-tag">Command line</span><span class="skill-tag">Users and groups</span><span class="skill-tag">File permissions</span><span class="skill-tag">TCP/IP</span><span class="skill-tag">DNS</span><span class="skill-tag">DHCP</span><span class="skill-tag">NAT</span><span class="skill-tag">Subnetting</span><span class="skill-tag">VLANs</span><span class="skill-tag">Wi-Fi</span><span class="skill-tag">VPNs</span><span class="skill-tag">Firewalls</span><span class="skill-tag">Network troubleshooting</span><span class="skill-tag">Active Directory / LDAP</span><span class="skill-tag">Backup and recovery</span><span class="skill-tag">IT asset management</span><span class="skill-tag">Authentication</span><span class="skill-tag">Encryption</span><span class="skill-tag">Malware defence</span></div>
+<div class="cert-badges"><span class="cert-badge">Google IT Support Professional Certificate</span><span class="cert-badge">Network+ N10-009 course (Udemy)</span><span class="cert-badge">Security+ SY0-701 (studying)</span></div>
+</div>
+</div>
+
+<div class="section-row" id="contact">
+<h2 class="section-label">Contact</h2>
+<div class="section-content">
+<div class="contact-list">
+<div class="contact-item"><span class="contact-label">Email:</span><a href="mailto:sachinsnair.job@gmail.com">sachinsnair.job@gmail.com</a><button class="copy-email-btn" onclick="copyEmail(this,'sachinsnair.job@gmail.com')"><i class="fas fa-copy"></i> Copy</button></div>
+<div class="contact-item"><span class="contact-label">Phone:</span><a href="tel:+14379709889">+1 (437) 970-9889</a><a class="copy-email-btn call-btn" href="tel:+14379709889"><i class="fas fa-phone"></i> Call</a></div>
+<div class="contact-item"><span class="contact-label">LinkedIn:</span><a href="https://www.linkedin.com/in/sachinsnair06/" target="_blank" rel="noopener">linkedin.com/in/sachinsnair06</a></div>
+<div class="contact-item"><span class="contact-label">GitHub:</span><a href="https://github.com/sachinsnair06" target="_blank" rel="noopener">github.com/sachinsnair06</a></div>
+</div>
+<p class="avail">Canadian permanent resident with an Ontario Class G driver’s licence. Willing to travel for onsite support, and available evenings and weekends.</p>
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <div class="footer">
+      © 2026 Sachin Sasi Nair &bull; All rights reserved
+    </div>
+
+  </div><!-- /page -->
+  </div><!-- /smooth-root -->
+  </div><!-- /smooth-wrapper -->
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="resume-data.js"></script>
+
+</body>
+</html>
